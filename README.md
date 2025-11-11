@@ -25,10 +25,9 @@ It demonstrates **basic natural language querying** and **role-based access cont
 
 ## 🗂️ Folder Structure
 dumroo-ai-assignment/
-├─ data/
-│ └─ students.csv
-├─ app.py # Terminal-based version
-├─ app_streamlit.py # Streamlit web version
+─ data/ students.csv
+-app.py # Terminal-based version
+-app_streamlit.py # Streamlit web version
 
 
 
