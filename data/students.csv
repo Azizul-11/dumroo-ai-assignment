@@ -1,0 +1,6 @@
+student_name,grade,region,homework_submitted,quiz_score,quiz_date
+Anita,8,North,yes,85,2025-11-03
+Rahul,8,North,no,78,2025-11-04
+Sana,8,North,no,0,2025-11-05
+Arjun,9,West,yes,80,2025-11-03
+Riya,9,West,no,0,2025-11-04
